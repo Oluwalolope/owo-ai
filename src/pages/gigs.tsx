@@ -3,7 +3,6 @@ import { Search, Filter } from "lucide-react";
 import { GigCard } from "../components/gig-card";
 import { Input } from "../components/ui/input";
 import { Button } from "../components/ui/button";
-import { Badge } from "../components/ui/badge";
 
 const mockGigs = [
   {

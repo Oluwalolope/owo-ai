@@ -3,7 +3,6 @@ import { Search, Filter, Star } from "lucide-react";
 import { OpportunityCard } from "../components/opportunity-card";
 import { Input } from "../components/ui/input";
 import { Button } from "../components/ui/button";
-import { Badge } from "../components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "../components/ui/tabs";
 
 const mockOpportunities = [
